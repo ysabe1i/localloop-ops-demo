@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+
+# real data exported from the app: never commit
+local-loop-backup-*.json
+merchants-*.csv
+*.csv
+dist-demo
